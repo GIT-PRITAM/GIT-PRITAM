@@ -1,6 +1,6 @@
 # Hi 👋, I'm Pritam Sarkar
 
-A passionate **Full Stack Web Developer** 🚀  
+A passionate **Full Stack Developer** 🚀  
 
 - 🌱 I’m currently exploring **RAG Pipeline**
 - 💬 Ask me about **MERN Stack**
